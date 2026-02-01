@@ -63,3 +63,5 @@ Example:
 ```python
 sas_token = dbutils.secrets.get("YOUR_SCOPE_NAME", "YOUR_SECRET_KEY")
 spark.conf.set(f"fs.azure.sas.{container}.{storage_account}.blob.core.windows.net", sas_token)
+
+UI : https://github.com/AmaneQaddah/LabProject
