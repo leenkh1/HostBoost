@@ -1,4 +1,4 @@
-# Hoostboost
+# Hostboost
 ## How to Run (Databricks Notebook)
 
 This repository includes a Databricks notebook (`HostBoost.ipynb`) that:
